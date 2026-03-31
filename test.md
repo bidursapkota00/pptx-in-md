@@ -128,12 +128,6 @@ By Author Name
 
 ---
 
-<style scoped>
-  p, ul, ol, pre {
-    font-size: 20pt; /* Reduced from 28pt */
-  }
-</style>
-
 # Backend Implementation
 
 Here is a sample code block for a Django-based view:
